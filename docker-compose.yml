@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: agentshield-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - DATABASE_URL=sqlite:///./agentshield.db
+      - SYNC_DATABASE_URL=sqlite:///./agentshield.db
+      - SECRET_KEY=agentshield-super-secret-production-grade-key-2026-xyz-ai-gateway
+      - DEMO_MODE=True
+    volumes:
+      - ./agentshield_data:/app/data
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: agentshield-frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
