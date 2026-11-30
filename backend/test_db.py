@@ -8,7 +8,7 @@ from sqlalchemy.ext.asyncio import create_async_engine
 from sqlalchemy import text
 
 async def test():
-    print("Testing connection...", flush=True)
+    print("Testing connection...", flush=True) 
     engine = create_async_engine("sqlite+aiosqlite:///./test.db")
     async with engine.begin() as conn:
         res = await conn.execute(text("SELECT 1"))
