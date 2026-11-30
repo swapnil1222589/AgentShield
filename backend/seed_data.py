@@ -14,6 +14,6 @@ def main():
     with SessionLocal() as session:
         seed_database(session)
     print("Database seeding completed successfully.", flush=True)
-#data
+#data 
 if __name__ == "__main__":
     main()
