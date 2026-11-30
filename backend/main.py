@@ -1,7 +1,7 @@
 import sys
 import os
 
-# Add both current dir and parent dir to sys.path so imports work regardless of working dir
+# Add both current dir and parent dir to sys.path so imports work regardless of working dirs
 current_dir = os.path.abspath(os.path.dirname(__file__)) 
 parent_dir = os.path.abspath(os.path.join(current_dir, ".."))
 
