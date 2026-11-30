@@ -1,0 +1,29 @@
+services:
+  # 1. AgentShield Backend API (FastAPI)
+  - type: web
+    name: agentshield-backend
+    runtime: python
+    buildCommand: "pip install -r backend/requirements.txt"
+    startCommand: "python -m uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: PYTHONPATH
+        value: .
+      - key: DEMO_MODE
+        value: "True"
+      - key: ENABLE_AUDIT_HASH_CHAIN
+        value: "True"
+
+  # 2. AgentShield Frontend UI (React + Vite)
+  - type: web
+    name: agentshield-ui
+    runtime: static
+    rootDir: frontend
+    buildCommand: "npm install && npm run build"
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /api/*
+        destination: https://agentshield-backend.onrender.com/api/*
+      - type: rewrite
+        source: /*
+        destination: /index.html
