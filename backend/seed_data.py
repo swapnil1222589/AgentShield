@@ -5,7 +5,7 @@ import os
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))) 
 
 from backend.app.core.database import init_db, SessionLocal
-from backend.app.services.seed import seed_database
+from backend.app.services.seed import seed_database 
 
 def main():
     print("Initializing database tables...", flush=True)
