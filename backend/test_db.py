@@ -2,7 +2,7 @@ import sys
 import asyncio
  
 if sys.platform == "win32": 
-    asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
+    asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy()) 
 
 from sqlalchemy.ext.asyncio import create_async_engine
 from sqlalchemy import text 
