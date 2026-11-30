@@ -2,7 +2,7 @@ import pytest
 from backend.app.detection.engine import DetectionEngine
 from backend.app.detection.rules import INJECTION_RULES, decode_obfuscated_payloads
 from backend.app.detection.context_guard import ContextGuard 
-from backend.app.detection.ml_classifier import ml_classifier
+from backend.app.detection.ml_classifier import ml_classifier 
 
 #inputs
 def test_direct_prompt_injection_detection():
