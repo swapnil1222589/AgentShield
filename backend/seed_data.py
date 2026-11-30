@@ -2,7 +2,7 @@ import sys
 import os
 
 # Ensure backend root is in sys.path
-sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))) 
 
 from backend.app.core.database import init_db, SessionLocal
 from backend.app.services.seed import seed_database
