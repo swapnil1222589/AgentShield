@@ -11,7 +11,7 @@ if parent_dir not in sys.path:
     sys.path.insert(0, parent_dir)
 
 try:
-    from backend.app.main import app
+    from backend.app.main import app 
 except ImportError:
     from app.main import app
 
