@@ -9,7 +9,7 @@ from backend.app.services.seed import seed_database
 
 def main():
     print("Initializing database tables...", flush=True)
-    init_db()
+    init_db() 
     print("Seeding initial security rules, agents, and policies...", flush=True)
     with SessionLocal() as session:
         seed_database(session)
