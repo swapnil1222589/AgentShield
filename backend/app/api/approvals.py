@@ -11,7 +11,7 @@ from backend.app.policies.firewall import ToolCallFirewall
 from backend.app.core.security import compute_arguments_hash
 from backend.app.audit.chain import AuditChainedLogger
 
-router = APIRouter(prefix="/approvals", tags=["Human Approvals"])
+router = APIRouter(prefix="/approvals", tags=["Human Approvals"]) 
 
 @router.get("", response_model=List[ApprovalResponse])
 def list_approvals(status: str = "PENDING", db: Session = Depends(get_db)):
