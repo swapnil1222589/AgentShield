@@ -37,7 +37,7 @@ def take_approval_action(
     current_hash = compute_arguments_hash(
         agent_id=approval.agent_id,
         tool_name=approval.tool_name,
-        arguments=approval.tool_arguments_json
+        arguments=approval.tool_arguments_json 
     )
     if current_hash != approval.arguments_hash:
         approval.status = "REJECTED"
