@@ -13,7 +13,7 @@ from backend.app.audit.chain import AuditChainedLogger
 
 router = APIRouter(prefix="/approvals", tags=["Human Approvals"]) 
 
-@router.get("", response_model=List[ApprovalResponse])
+@router.get("", response_model=List[ApprovalResponse]) 
 def list_approvals(status: str = "PENDING", db: Session = Depends(get_db)):
     if status == "ALL":
         return db.query(ApprovalRequest).order_by(desc(ApprovalRequest.created_at)).all()
