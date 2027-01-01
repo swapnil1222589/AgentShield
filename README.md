@@ -10,7 +10,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 **An independent, zero-trust AI security gateway that intercepts, evaluates, and neutralizes prompt injections, unauthorized tool calls, indirect document poisoning, and sensitive data leakage.**
-
+ 
 [Quickstart](#quickstart) • [Architecture](#architecture) • [Features](#key-features) • [Attack Simulator](#attack-simulator) • [Red Team Benchmark](#red-team-benchmark) • [Documentation](docs/ARCHITECTURE.md)
 
 </div>
