@@ -1,6 +1,6 @@
 # AgentShield — AI Agent Security Gateway & Prompt Injection Firewall
 
-<div align="center"> 
+<div align="center">  
 
 ![AgentShield Security Gateway](https://img.shields.io/badge/Security-Zero--Trust_AI_Gateway-blue?style=for-the-badge&logo=shield)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
